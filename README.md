@@ -1,42 +1,34 @@
 ## About Me
-I'm in my first year of studies at the University of Guelph in Computer Science. I have ~5 years of programming experience, primarily working in Rust, C, and C++ on systems and low-level development. 
 
-My favourite languages to work in are Rust and C, however, my full language suite is listed below. Something cool about me is that I also founded and own a Roblox game on the side, which peaked at ~5,000 concurrent users with 13 million visits, though I'm not too driven about game development.
+I'm a first-year Computer Science student at the University of Guelph with ~5 years of programming experience, mostly in Rust, C, and C++ on systems and low-level development. My favourite languages to work in are Rust and C.
 
-**Languages**: `Rust`, `C`, `C++`, `Python`, `Go`, `Lua`, `JavaScript/TypeScript`, `HTML`, `CSS`, and `MATLAB`. 
+On the side, I founded and run a Roblox game that reached **13 million visits** and peaked at **~5,000 concurrent players**.
+
+**Languages**: `Rust`, `C`, `C++`, `Luau`, `Python`, `Go`, `JavaScript/TypeScript`, `HTML`, `CSS`, and `MATLAB`.
 
 ## Projects
-I could go on about all my projects forever. To save both of us some time, I listed some of my most interesting recent projects below, in my opinion:
 
-### [OBDium](https://github.com/provrb/obdium)  
-> A Rust-based vehicle diagnostics tool designed to connect with ELM327 adapters, offering live OBD-II data, fault code analysis, and offline VIN decoding.
+A grouped tour of my favourite work. Each project links to its repository.
 
-_If you are interested in OBDium, consider taking a peek at my most recent project below, Protium, which works in conjunction with OBDium._
+### Vehicle & Hardware Systems
 
-![Rust](https://img.shields.io/badge/Rust-000?style=for-the-badge&logo=rust&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![HTML](https://img.shields.io/badge/html-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=white)
+- **[OBDium](https://github.com/provrb/obdium)** &nbsp;`Rust` `Tauri` `SQLite` — Cross-platform vehicle diagnostics app that reads and decodes live OBD-II data from ELM327 adapters fully offline, with a custom VIN decoder and a built-in MCP server. 525+ stars.
+- **[Protium](https://github.com/provrb/protium)** &nbsp;`Rust` — A multi-node CAN bus simulator with a complete ISO 11898-1 implementation, used as a hardware-free test harness for OBDium.
+- **[Solis](https://github.com/provrb/solis)** &nbsp;`Rust` `TypeScript` `Tauri` — An F1 telemetry parser that decodes live UDP data into a typed model, with a voice-driven AI race engineer. (WIP)
 
-### [Protium](https://github.com/provrb/protium)
-> A Rust library for simulating CAN bus communication with multi-node support and complete ISO 11898-1 protocol implementation.
+### Systems & Low-Level
 
-![Rust](https://img.shields.io/badge/Rust-000?style=for-the-badge&logo=rust&logoColor=white)
+- **[Custom VM](https://github.com/provrb/vm)** &nbsp;`C` — A stack-based bytecode virtual machine and lexer for a custom x86-64-inspired assembly language, with registers, flags, jumps, syscalls, and an Arduino pin-I/O port.
+- **[os](https://github.com/provrb/os)** &nbsp;`Rust` — A small x86-64 kernel: VGA output, interrupts, a GDT, paging, a heap allocator, and the first steps into user mode.
 
-### [REACT](https://github.com/provrb/react)
-> A security research project demonstrating a privilege-escalation chain leading to persistent system, TrustedInstaller-level control
+### Security Research
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![ASM](https://img.shields.io/badge/asm-%23000000.svg?style=for-the-badge)
-### [Solis](https://github.com/provrb/solis)
-> An F1 22 telemetry parsing web-app integrating a voice-driven AI race engineer, built to interpret live telemetry, simulate strategy calls, and deliver real-time strategic feedback. (WIP. INCOMPLETE)
+- **[REACT](https://github.com/provrb/react)** &nbsp;`C++` `x86-64 Asm` — A Windows red-team research framework exploring EDR evasion through direct syscalls, privilege escalation to TrustedInstaller, and an encrypted C2 channel. Comes with a [full write-up](https://provrb.github.io/Logicgate-Rootkit/).
+- **[web-hacker](https://github.com/provrb/web-hacker)** &nbsp;`C++` — A study of how Chrome and Firefox encrypt saved credentials, reverse-engineering DPAPI, AES-256-GCM, and Mozilla's NSS.
+- **[libprocman](https://github.com/provrb/libprocman)** &nbsp;`C++` — A Windows library for process management, access-token manipulation, and low-level NT API access.
 
-![Rust](https://img.shields.io/badge/Rust-000?style=for-the-badge&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=white)
+### Tools & Applications
 
+- **[FRCScout](https://github.com/provrb/FRCScout)** &nbsp;`C++` `wxWidgets` `SQLite` — A desktop scouting app for my FIRST Robotics team that records match data and predicts outcomes with a random-forest model.
+- **[SQLight](https://github.com/provrb/SQLight)** &nbsp;`C++` — A graphical SQLite editor, like a JetBrains IDE but for SQLite.
+- **[webc](https://github.com/provrb/webc)** &nbsp;`C++23` — A web crawler built with Boost.Beast and SQLite, with batched database writes for throughput.
