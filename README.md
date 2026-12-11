@@ -10,13 +10,13 @@ I built and ran a large multiplayer horror game on Roblox, growing the game to *
 
 **[OBDium](https://github.com/provrb/obdium)** | `Rust` · `Tauri` · `SQLite` | ★ 525+ · 13k+ downloads
 
-A Rust-based vehicle diagnostics suite designed to connect with ELM327 adapters, offering live OBD-II data, fault code analysis, offline VIN decoding alongside an MCP server.
+A Rust-based vehicle diagnostics suite that connects to ELM327 adapters, offering live OBD-II data, fault code analysis, offline VIN decoding, and an MCP server.
 
 **[Protium](https://github.com/provrb/protium)** | `Rust`
 
 A multi-node CAN bus simulator with a full ISO 11898-1 implementation that decodes **~11M frames/sec**.
 
-**[REACT](https://github.com/provrb/react)** | `C++` · `x86-64 Assembly` | [write-up](https://provrb.github.io/Logicgate-Rootkit/)
+**[REACT](https://github.com/provrb/react)** | `C++` · `x86-64 Assembly` | [write-up](https://provrb.github.io/react/)
 
 A Windows security-research framework built from scratch: EDR evasion through direct syscalls, privilege escalation to TrustedInstaller, and a protected C2 channel using RSA-2048 + AES-256 encryption.
 
