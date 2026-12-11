@@ -1,42 +1,37 @@
-## About Me
-I'm in my first year of studies at the University of Guelph in Computer Science. I have ~5 years of programming experience, primarily working in Rust, C, and C++ on systems and low-level development. 
+# About Me
+[LinkedIn](https://www.linkedin.com/in/ethanoliveira/) · [Contact](mailto:ethanjamesoliveira@gmail.com) · [GitHub](https://github.com/provrb)
 
-My favourite languages to work in are Rust and C, however, my full language suite is listed below. Something cool about me is that I also founded and own a Roblox game on the side, which peaked at ~5,000 concurrent users with 13 million visits, though I'm not too driven about game development.
+I am a systems & low-level programmer in my first year of Computer Science (Co-op) @ the University of Guelph. I primarily work in `Rust`, `C`, and `C++`; however, I have used the following languages in various projects: `Python`, `Go`, `Lua`, `JavaScript/TypeScript`, `HTML`, and `CSS`.
 
-**Languages**: `Rust`, `C`, `C++`, `Python`, `Go`, `Lua`, `JavaScript/TypeScript`, `HTML`, `CSS`, and `MATLAB`. 
+## What I've Shipped
+I built and ran a large multiplayer horror game on Roblox, growing the game to **13 million visits**, **5,000 peak concurrent users** and generating roughly **$63k CAD** in gross revenue. As the Founder, I wrote most of the `Luau` codebase myself (gameplay, client-server systems, core architecture) and led a small team of animators and scripters. It's since wound down but taught me the skill of project management and how to ship something real, properly, to a lot of people.
 
 ## Projects
-I could go on about all my projects forever. To save both of us some time, I listed some of my most interesting recent projects below, in my opinion:
 
-### [OBDium](https://github.com/provrb/obdium)  
-> A Rust-based vehicle diagnostics tool designed to connect with ELM327 adapters, offering live OBD-II data, fault code analysis, and offline VIN decoding.
+**[OBDium](https://github.com/provrb/obdium)** | `Rust` · `Tauri` · `SQLite` | ★ 525+ · 13k+ downloads
 
-_If you are interested in OBDium, consider taking a peek at my most recent project below, Protium, which works in conjunction with OBDium._
+A Rust-based vehicle diagnostics suite designed to connect with ELM327 adapters, offering live OBD-II data, fault code analysis, offline VIN decoding alongside an MCP server.
 
-![Rust](https://img.shields.io/badge/Rust-000?style=for-the-badge&logo=rust&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![HTML](https://img.shields.io/badge/html-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=white)
+**[Protium](https://github.com/provrb/protium)** | `Rust`
 
-### [Protium](https://github.com/provrb/protium)
-> A Rust library for simulating CAN bus communication with multi-node support and complete ISO 11898-1 protocol implementation.
+A multi-node CAN bus simulator with a full ISO 11898-1 implementation that decodes **~11M frames/sec**.
 
-![Rust](https://img.shields.io/badge/Rust-000?style=for-the-badge&logo=rust&logoColor=white)
+**[REACT](https://github.com/provrb/react)** | `C++` · `x86-64 Assembly` | [write-up](https://provrb.github.io/Logicgate-Rootkit/)
 
-### [REACT](https://github.com/provrb/react)
-> A security research project demonstrating a privilege-escalation chain leading to persistent system, TrustedInstaller-level control
+A Windows security-research framework built from scratch: EDR evasion through direct syscalls, privilege escalation to TrustedInstaller, and a protected C2 channel using RSA-2048 + AES-256 encryption.
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![ASM](https://img.shields.io/badge/asm-%23000000.svg?style=for-the-badge)
-### [Solis](https://github.com/provrb/solis)
-> An F1 22 telemetry parsing web-app integrating a voice-driven AI race engineer, built to interpret live telemetry, simulate strategy calls, and deliver real-time strategic feedback. (WIP. INCOMPLETE)
+**[Custom VM](https://github.com/provrb/vm)** | `C`
 
-![Rust](https://img.shields.io/badge/Rust-000?style=for-the-badge&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=white)
+A stack-based bytecode VM and assembly language with ~40 instructions, running **~55M instructions/sec**. Capable of running on an Arduino (tested).
 
+*More:* [web-hacker](https://github.com/provrb/web-hacker) · [Solis](https://github.com/provrb/solis) · [FRCScout](https://github.com/provrb/FRCScout) · [os](https://github.com/provrb/os) · [SQLight](https://github.com/provrb/SQLight) · [webc](https://github.com/provrb/webc)
+
+## Education
+**University of Guelph** — Bachelor of Computing (Honours), Computer Science, Co-op · 2026–2031. (My first Co-op work term is Winter 2028)
+
+## Skills
+**Languages:** Rust, C, C++, x86-64 Assembly, Luau, Python, Go, JavaScript/TypeScript, SQL
+
+**Tools:** Linux, Git, GitHub Actions (CI/CD), Cargo, CMake, Make, SQLite, Tauri, wxWidgets, mlpack
+
+**Concepts:** Systems programming, operating systems, multithreading & concurrency, memory management, networking & sockets, cryptography (RSA-2048, AES-256), protocol design & parsing (CAN bus, OBD-II, ISO 11898-1), reverse engineering, Windows internals (Win32/NT API, direct syscalls), embedded (Arduino), databases, machine learning (random forests)
